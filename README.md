@@ -56,7 +56,7 @@ I design, build and publish mobile apps on my own, from the first sketch to the 
 
 <h2 align="center">A year of commits</h2>
 
-<img src="https://raw.githubusercontent.com/furkanava/furkanava/main/assets/year.svg?v=1798564813908" width="100%" alt="ASCII drawing of an Amsterdam canal at night, with the houses lit up by the last year of GitHub commits">
+<img src="https://raw.githubusercontent.com/furkanava/furkanava/main/assets/year.svg?v=1798566716646" width="100%" alt="ASCII drawing of an Amsterdam canal at night, with the houses lit up by the last year of GitHub commits">
 
 Amsterdam, typed out. Each house is a week, lit up by its commits. Warmer windows come from busier days. A [small script](art/paint.mjs) redraws it every Monday.
 
